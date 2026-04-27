@@ -1,0 +1,77 @@
+.form {
+  display: grid;
+  gap: 18px;
+  margin-bottom: 18px;
+  padding: 24px;
+  color: #191265;
+  background-color: #ebebdf;
+  border: 1px solid rgba(235, 235, 223, 0.45);
+  border-radius: 8px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.28);
+}
+
+.fieldGroup {
+  display: grid;
+  gap: 8px;
+}
+
+.label {
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.input {
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 14px;
+  color: #191265;
+  background-color: rgba(255, 255, 255, 0.58);
+  border: 2px solid rgba(25, 18, 101, 0.24);
+  border-radius: 6px;
+  outline: none;
+  font: inherit;
+  transition:
+    border-color 180ms ease,
+    box-shadow 180ms ease,
+    background-color 180ms ease;
+}
+
+.input:focus {
+  background-color: #ffffff;
+  border-color: #191265;
+  box-shadow: 0 0 0 4px rgba(25, 18, 101, 0.14);
+}
+
+.error {
+  min-height: 18px;
+  color: #7d1426;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.button {
+  justify-self: start;
+  min-height: 44px;
+  padding: 0 20px;
+  color: #ebebdf;
+  background-color: #191265;
+  border: 2px solid #191265;
+  border-radius: 6px;
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+  transition:
+    transform 180ms ease,
+    background-color 180ms ease,
+    color 180ms ease;
+}
+
+.button:hover,
+.button:focus {
+  color: #191265;
+  background-color: transparent;
+}
+
+.button:active {
+  transform: translateY(1px);
+}

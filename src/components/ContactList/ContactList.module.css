@@ -1,0 +1,9 @@
+.list {
+  display: grid;
+  gap: 14px;
+  list-style: none;
+}
+
+.item {
+  min-width: 0;
+}

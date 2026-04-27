@@ -1,0 +1,36 @@
+.searchBox {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 18px;
+  padding: 20px 24px;
+  color: #ebebdf;
+  background-color: rgba(235, 235, 223, 0.1);
+  border: 1px solid rgba(235, 235, 223, 0.28);
+  border-radius: 8px;
+  backdrop-filter: blur(10px);
+}
+
+.label {
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.input {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 14px;
+  color: #ebebdf;
+  background-color: rgba(25, 18, 101, 0.4);
+  border: 2px solid rgba(235, 235, 223, 0.32);
+  border-radius: 6px;
+  outline: none;
+  font: inherit;
+  transition:
+    border-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.input:focus {
+  border-color: #ebebdf;
+  box-shadow: 0 0 0 4px rgba(235, 235, 223, 0.14);
+}
